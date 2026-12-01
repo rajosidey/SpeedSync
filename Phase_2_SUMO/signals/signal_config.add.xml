@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <tlLogic id="center"
+            type="static"
+            programID="1"
+            offset="0">
+
+        <!-- Phase 1: Green -->
+        <phase duration="30"
+               state="GGGggrrrrrGGGggrrrrr"/>
+
+        <!-- Phase 2: Yellow -->
+        <phase duration="3"
+               state="yyyyyrrrrryyyyyrrrrr"/>
+
+        <!-- Phase 3: Green -->
+        <phase duration="30"
+               state="rrrrrGGGggrrrrrGGGgg"/>
+
+        <!-- Phase 4: Yellow -->
+        <phase duration="3"
+               state="rrrrryyyyyrrrrryyyyy"/>
+
+    </tlLogic>
+</additional>

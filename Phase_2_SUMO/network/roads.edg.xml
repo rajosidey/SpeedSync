@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- Horizontal roads -->
+    <edge id="west_in" from="west" to="center"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <edge id="east_out" from="center" to="east"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <edge id="east_in" from="east" to="center"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <edge id="west_out" from="center" to="west"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <!-- Vertical roads -->
+    <edge id="south_in" from="south" to="center"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <edge id="north_out" from="center" to="north"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <edge id="north_in" from="north" to="center"
+          priority="3" numLanes="2" speed="13.89"/>
+
+    <edge id="south_out" from="center" to="south"
+          priority="3" numLanes="2" speed="13.89"/>
+</edges>
